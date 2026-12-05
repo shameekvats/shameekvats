@@ -29,7 +29,7 @@ electronics projects and self-hosted home servers.
 | [raspberry-pi-5-nas](https://github.com/shameekvats/raspberry-pi-5-nas) | Low-power Pi 5 NAS with a 5-drive SATA HAT: OpenMediaVault, SnapRAID, Nextcloud, Immich, Home Assistant |
 | [Old-laptop-home-server](https://github.com/shameekvats/Old-laptop-home-server) | Turning a 32-bit netbook into a headless file server (Debian, Samba, FileBrowser) |
 | [microbit-robot-arm](https://github.com/shameekvats/microbit-robot-arm) | 4-DOF robot arm on a BBC micro:bit — MicroPython, joystick and Bluetooth control |
-| [t-3d](https://github.com/shameekvats/t-3d) | Website for Tattva-3D, my 3D printing and design service (Astro, English/Danish) |
+| [Tattva-3D website](https://t-3d.me) | Website for my 3D printing and design service (Astro, English/Danish; source private) |
 | [shameekvats.github.io](https://github.com/shameekvats/shameekvats.github.io) | My portfolio, blog and publications (Jekyll) |
 | [low-key](https://github.com/shameekvats/low-key) | Website for Low Key Events, a community events series |
 
